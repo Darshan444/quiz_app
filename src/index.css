@@ -1,13 +1,29 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root {
+--brand-accent: #dc3545; /* Bootstrap danger */
+--paper: #fdfcf6;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+
+body {
+background: var(--paper);
+}
+
+
+/* Card-like container for central column */
+.main-col {
+max-width: 640px;
+}
+
+
+/* Option buttons */
+.option-btn {
+text-align: left;
+}
+.option-btn.disabled { pointer-events: none; opacity: 0.9; }
+.option-correct { border-color: #28a745 !important; background: #e6f4ea; }
+.option-incorrect { border-color: #dc3545 !important; background: #fde9ec; }
+
+
+.timer-pill {
+min-width: 56px;
 }

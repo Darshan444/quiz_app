@@ -1,0 +1,130 @@
+.result-page {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.result-header {
+  background-color: white;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.result-logo span {
+  color: #dc3545;
+}
+
+.result-logo span:last-child {
+  font-weight: bold;
+}
+
+.user-badge {
+  width: 40px;
+  height: 40px;
+  background-color: #6c5ce7;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-container {
+  margin-top: 80px;
+}
+
+.result-emoji {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  font-size: 3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-emoji.success {
+  background-color: #d4edda;
+  color: #22c55e;
+}
+
+.result-emoji.fail {
+  background-color: #fff3cd;
+  color: #dc3545;
+}
+
+.result-message {
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  margin-bottom: 20px;
+}
+
+.result-subtext {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}
+
+.score-circle {
+  width: 150px;
+  height: 150px;
+  border: 3px solid #dc3545;
+  border-radius: 50%;
+  font-size: 3rem;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.score-phrase {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #6c5ce7;
+}
+
+.result-summary {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.result-summary-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.result-summary span {
+  font-size: 1rem;
+}
+
+.correct {
+  color: #22c55e;
+}
+
+.incorrect {
+  color: #dc3545;
+}
+
+.unanswered {
+  color: #6c757d;
+}
+
+.retake-btn {
+  background-color: white;
+  color: #dc3545;
+  border: 2px solid #dc3545;
+  border-radius: 25px;
+  padding: 12px 40px;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.retake-btn:hover {
+  background-color: #dc3545;
+  color: white;
+}
